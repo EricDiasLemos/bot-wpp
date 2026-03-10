@@ -1,0 +1,12 @@
+.git
+.gitignore
+node_modules
+.wwebjs_cache
+.wwebjs_auth
+__pycache__
+*.log
+*.pyc
+*.pyo
+*.pyd
+venv
+.venv
